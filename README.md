@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1833 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1834 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -227,6 +227,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Annecy (Francia) vs Vila Nova de Gaia (Portugal): Annecy (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-vila-nova-de-gaia-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-vila-nova-de-gaia-pt> |
 | [Venta en Annecy (Francia) vs Vila Verde (Portugal): Annecy (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-vila-verde-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-vila-verde-pt> |
 | [Venta en Annecy (Francia) vs Villa Carlos Paz (Argentina): Annecy (Francia) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-villa-carlos-paz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-villa-carlos-paz-ar> |
+| [Venta en Annecy (Francia) vs Villa Robles (Argentina): Annecy (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-villa-robles-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-villa-robles-ar> |
 | [Venta en Annecy (Francia) vs West Kelowna (Canadá): Annecy (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-west-kelowna-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-west-kelowna-ca> |
 | [Venta en Annecy (Francia) vs Zapallar (Chile): Zapallar (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-zapallar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-zapallar-cl> |
 | [Venta en Annecy (Francia) vs Zaragoza (España): Annecy (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-zaragoza-es.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-zaragoza-es> |
