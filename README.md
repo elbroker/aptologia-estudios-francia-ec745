@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1834 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1835 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -1636,6 +1636,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Reims (Francia) vs Santiago (República Dominicana): Reims (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-santiago-do.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-santiago-do> |
 | [Venta en Reims (Francia) vs Santo Domingo (República Dominicana): Reims (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-santo-domingo-do.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-santo-domingo-do> |
 | [Venta en Reims (Francia) vs Seixal (Portugal): Seixal (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-seixal-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-seixal-pt> |
+| [Venta en Reims (Francia) vs Sobradinho (Brasil): Reims (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-sobradinho-br.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-sobradinho-br> |
 | [Venta en Reims (Francia) vs São José (Brasil): Reims (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-sao-jose-br.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-sao-jose-br> |
 | [Venta en Reims (Francia) vs São Vicente (Brasil): Reims (Francia) es 3,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-sao-vicente-br.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-sao-vicente-br> |
 | [Venta en Reims (Francia) vs Torres Novas (Portugal): Torres Novas (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-reims-fr-vs-torres-novas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-reims-fr-vs-torres-novas-pt> |
