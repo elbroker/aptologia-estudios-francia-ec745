@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1830 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1831 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -1468,6 +1468,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Narbonne (Francia) vs Taguatinga (Brasil): Narbonne (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-narbonne-fr-vs-taguatinga-br.html) | <https://www.aptologia.com/estudios/comparar-venta-narbonne-fr-vs-taguatinga-br> |
 | [Venta en Narbonne (Francia) vs Torres Novas (Portugal): Torres Novas (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-narbonne-fr-vs-torres-novas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-narbonne-fr-vs-torres-novas-pt> |
 | [Venta en Narbonne (Francia) vs Vernon (Canadá): Vernon (Canadá) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-narbonne-fr-vs-vernon-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-narbonne-fr-vs-vernon-ca> |
+| [Venta en Narbonne (Francia) vs Vigo (España): Vigo (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-narbonne-fr-vs-vigo-es.html) | <https://www.aptologia.com/estudios/comparar-venta-narbonne-fr-vs-vigo-es> |
 | [Venta en Narbonne (Francia) vs Yerba Buena (Argentina): Narbonne (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-narbonne-fr-vs-yerba-buena-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-narbonne-fr-vs-yerba-buena-ar> |
 | [Venta en Nice (Francia) vs North Vancouver (Canadá): North Vancouver (Canadá) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-nice-fr-vs-north-vancouver-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-nice-fr-vs-north-vancouver-ca> |
 | [Venta en Nice (Francia) vs Palmela (Portugal): Palmela (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-nice-fr-vs-palmela-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-nice-fr-vs-palmela-pt> |
