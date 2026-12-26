@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (2649 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (2650 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -254,6 +254,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Angers (Francia) vs Lisboa (Portugal): Lisboa (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-lisboa-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-lisboa-pt> |
 | [Venta en Angers (Francia) vs Loures (Portugal): Loures (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-loures-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-loures-pt> |
 | [Venta en Angers (Francia) vs Lourinhã (Portugal): Lourinhã (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-lourinha-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-lourinha-pt> |
+| [Venta en Angers (Francia) vs Lousada (Portugal): Lousada (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-lousada-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-lousada-pt> |
 | [Venta en Angers (Francia) vs Lousã (Portugal): Lousã (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-lousa-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-lousa-pt> |
 | [Venta en Angers (Francia) vs Lyon (Francia): Lyon (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-vs-lyon.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-vs-lyon> |
 | [Venta en Angers (Francia) vs Merlo (Argentina): Angers (Francia) es 3,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-angers-fr-vs-merlo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-angers-fr-vs-merlo-ar> |
