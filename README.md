@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (1835 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (1836 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -499,6 +499,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bordeaux (Francia) vs Conselheiro Lafaiete (Brasil): Bordeaux (Francia) es 8,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-conselheiro-lafaiete-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-conselheiro-lafaiete-br> |
 | [Venta en Bordeaux (Francia) vs Entroncamento (Portugal): Entroncamento (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-entroncamento-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-entroncamento-pt> |
 | [Venta en Bordeaux (Francia) vs Esteban Echeverría (Argentina): Bordeaux (Francia) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-esteban-echeverria-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-esteban-echeverria-ar> |
+| [Venta en Bordeaux (Francia) vs Itabirito (Brasil): Bordeaux (Francia) es 10,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-itabirito-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-itabirito-br> |
 | [Venta en Bordeaux (Francia) vs La Matanza (Argentina): Bordeaux (Francia) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-la-matanza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-la-matanza-ar> |
 | [Venta en Bordeaux (Francia) vs Lambaré (Paraguay): Bordeaux (Francia) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-fr-vs-lambare-py.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-fr-vs-lambare-py> |
 | [Venta en Bordeaux (Francia) vs Le Mans (Francia): Bordeaux (Francia) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bordeaux-vs-le-mans.html) | <https://www.aptologia.com/estudios/comparar-venta-bordeaux-vs-le-mans> |
