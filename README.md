@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (3778 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (3779 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -439,6 +439,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Annecy (Francia) vs Calamuchita (Argentina): Annecy (Francia) es 4,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-calamuchita-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-calamuchita-ar> |
 | [Venta en Annecy (Francia) vs Callao (Perú): Annecy (Francia) es 4,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-callao-pe.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-callao-pe> |
 | [Venta en Annecy (Francia) vs Caminha (Portugal): Annecy (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-caminha-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-caminha-pt> |
+| [Venta en Annecy (Francia) vs Castro Marim (Portugal): Castro Marim (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-castro-marim-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-castro-marim-pt> |
 | [Venta en Annecy (Francia) vs Chascomus (Argentina): Annecy (Francia) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-chascomus-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-chascomus-ar> |
 | [Venta en Annecy (Francia) vs Chilliwack (Canadá): Annecy (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-chilliwack-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-chilliwack-ca> |
 | [Venta en Annecy (Francia) vs Chía (Colombia): Annecy (Francia) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-annecy-fr-vs-chia-co.html) | <https://www.aptologia.com/estudios/comparar-venta-annecy-fr-vs-chia-co> |
