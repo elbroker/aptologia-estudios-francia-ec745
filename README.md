@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (3025 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (3026 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -661,6 +661,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Bergerac (Francia) vs San Miguel (Argentina): Bergerac (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-san-miguel-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-san-miguel-ar> |
 | [Venta en Bergerac (Francia) vs Santa Fe (Argentina): Bergerac (Francia) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santa-fe-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santa-fe-ar> |
 | [Venta en Bergerac (Francia) vs Santa Maria da Feira (Portugal): Santa Maria da Feira (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santa-maria-da-feira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santa-maria-da-feira-pt> |
+| [Venta en Bergerac (Francia) vs Santarém (Portugal): Santarém (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santarem-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santarem-pt> |
 | [Venta en Bergerac (Francia) vs Santiago (República Dominicana): Bergerac (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santiago-do.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santiago-do> |
 | [Venta en Bergerac (Francia) vs Santo André (Brasil): Bergerac (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santo-andre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santo-andre-br> |
 | [Venta en Bergerac (Francia) vs Santo Domingo (República Dominicana): Bergerac (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-bergerac-fr-vs-santo-domingo-do.html) | <https://www.aptologia.com/estudios/comparar-venta-bergerac-fr-vs-santo-domingo-do> |
