@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (3779 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (3780 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -1661,6 +1661,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Chartres (Francia) vs Sapucaia do Sul (Brasil): Chartres (Francia) es 3,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-sapucaia-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-sapucaia-do-sul-br> |
 | [Venta en Chartres (Francia) vs Saskatoon (Canadá): Saskatoon (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-saskatoon-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-saskatoon-ca> |
 | [Venta en Chartres (Francia) vs Seia (Portugal): Chartres (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-seia-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-seia-pt> |
+| [Venta en Chartres (Francia) vs Sorocaba (Brasil): Chartres (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-sorocaba-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-sorocaba-br> |
 | [Venta en Chartres (Francia) vs Surrey (Canadá): Surrey (Canadá) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-surrey-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-surrey-ca> |
 | [Venta en Chartres (Francia) vs São Caetano do Sul (Brasil): Chartres (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-sao-caetano-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-sao-caetano-do-sul-br> |
 | [Venta en Chartres (Francia) vs São José (Brasil): Chartres (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-chartres-fr-vs-sao-jose-br.html) | <https://www.aptologia.com/estudios/comparar-venta-chartres-fr-vs-sao-jose-br> |
