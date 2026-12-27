@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (3777 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (3778 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-ec745/
 
@@ -217,6 +217,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Albi (Francia) vs Nazaré (Portugal): Nazaré (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-nazare-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-nazare-pt> |
 | [Venta en Albi (Francia) vs Oeiras (Portugal): Oeiras (Portugal) es 3,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-oeiras-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-oeiras-pt> |
 | [Venta en Albi (Francia) vs Ourense (España): Ourense (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-ourense-es.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-ourense-es> |
+| [Venta en Albi (Francia) vs Ovar (Portugal): Ovar (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-ovar-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-ovar-pt> |
 | [Venta en Albi (Francia) vs Palma de Mallorca (España): Palma de Mallorca (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-palma-de-mallorca-es.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-palma-de-mallorca-es> |
 | [Venta en Albi (Francia) vs Papudo (Chile): Albi (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-papudo-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-papudo-cl> |
 | [Venta en Albi (Francia) vs Paraná (Argentina): Albi (Francia) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-ec745/comparar-venta-albi-fr-vs-parana-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-albi-fr-vs-parana-ar> |
